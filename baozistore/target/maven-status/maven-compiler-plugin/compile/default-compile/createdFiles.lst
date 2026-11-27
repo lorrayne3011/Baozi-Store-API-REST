@@ -1,0 +1,4 @@
+com\baozi\baozistore\model\Cliente.class
+com\baozi\baozistore\BaozistoreApplication.class
+com\baozi\baozistore\repository\ClienteRepository.class
+com\baozi\baozistore\controller\ClienteController.class
